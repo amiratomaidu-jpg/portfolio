@@ -15,6 +15,7 @@ window.VIDEOS = [
   { t:"2 серия", src:"video/boy3.mp4", poster:"video/boy3.webp", cat:"cartoon", series:"История мальчика" },
   { t:"3 серия", poster:"video/boy3.webp", cat:"cartoon", series:"История мальчика", soon:true },
   { t:"Онлайн-урок", src:"video/boy2.mp4", poster:"video/boy2.webp", cat:"cartoon" },
+  { t:"Лавка кукол", src:"video/m7.mp4", poster:"video/m7.webp", cat:"cartoon" },
   { t:"Сказка перед сном", src:"video/m6.mp4", poster:"video/m6.webp", cat:"cartoon" },
   { t:"Честный торговец", src:"video/m4.mp4", poster:"video/m4.webp", cat:"cartoon" },
   { t:"Мечеть своими руками", src:"video/m5.mp4", poster:"video/m5.webp", cat:"cartoon" },
